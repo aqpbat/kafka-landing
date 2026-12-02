@@ -87,3 +87,16 @@ npm run indexnow      # когда Plesk обновил сайт: отправи
 ```
 
 `npm run indexnow` (`scripts/indexnow.mjs`) отправляет все адреса из `dist/sitemap.xml` по протоколу IndexNow. Ключ — файл `public/<ключ>.txt`, он должен быть доступен на сайте (скрипт проверяет это сам). Можно передать отдельные адреса: `node scripts/indexnow.mjs https://kafka.kz/pricing`. Google IndexNow не поддерживает — для него хватает sitemap и Search Console.
+
+## GEO (ChatGPT и генеративный поиск)
+
+Техническая база сделана:
+
+- `robots.txt`: `OAI-SearchBot` (поиск ChatGPT), `ChatGPT-User` и `GPTBot` (обучение моделей) разрешены явно. Закрытие GPTBot не влияет на присутствие в поиске ChatGPT — сейчас он разрешён намеренно.
+- Контент отдаётся в HTML на сервере (Astro SSR) — AI-краулерам не нужен JavaScript; проверено на живом сайте.
+- Бренд описан единообразно: «KAFKA — платформа автоматизации ресторанов в Казахстане от OSU Technology» (meta description главной, Organization schema, `parentOrganization`, `alternateName: KAFKA.KZ`) — чтобы не путать с Apache Kafka и Францем Кафкой.
+- `SoftwareApplication` на главной (категория, ОС, языки, список модулей). `Offer` добавится к `/pricing` после подтверждения реальных цен, `Article` — с появлением статей.
+- `public/llms.txt` — краткая справка о платформе для AI-краулеров (не официальный фактор OpenAI).
+- Подтверждение GSC — HTML-файл `public/google0985cde14264fa81.html` (не удалять); IndexNow-ключ доступен.
+
+Ручные работы (регистрации, реальные цены и цифры, лендинги, статьи, кейсы, внешние упоминания) — **`docs/GEO-TODO.md`**. Аудит живого сайта от 2026-12-02: OAI-SearchBot/GPTBot получают 200, Cloudflare/WAF нет, sitemap полный, `noindex` только у 404, редиректы http/www/trailing-slash работают.

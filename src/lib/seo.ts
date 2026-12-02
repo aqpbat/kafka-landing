@@ -7,7 +7,7 @@ export const SITE = {
   name: 'Kafka',
   /** Default description (home page and pages without their own). */
   description:
-    'Kafka помогает ресторанам и кафе в Казахстане получать больше прямых заказов: своё приложение и QR-меню, AI-ассистент в WhatsApp, доставка, агрегаторы и программа лояльности. Работает с iiko и r_keeper.',
+    'KAFKA — платформа автоматизации ресторанов в Казахстане от OSU Technology. Своё приложение и QR-меню, AI-ассистент в WhatsApp, доставка, агрегаторы и программа лояльности. Работает с iiko и r_keeper.',
   /** Sharing image, 1200×630 (regenerate: node scripts/og.mjs). */
   ogImage: '/og.png',
   logo: '/logo.png',
@@ -60,6 +60,32 @@ export const HOME: Omit<PageMeta, 'file'> = {
   description: SITE.description,
   keywords:
     'приложение для ресторана, мобильное приложение для ресторана, приложение для кафе, своё приложение доставки еды, сайт для ресторана с онлайн-заказом, онлайн-заказ для ресторана, QR-меню, электронное меню для ресторана, меню по QR-коду, автоматизация ресторана, автоматизация кафе, автоматизация общепита, платформа для ресторанов, программа для ресторана, доставка для ресторана, своя доставка еды, программа лояльности для ресторана, бонусная программа для кафе, кешбэк для гостей, CRM для ресторана, WhatsApp-бот для заказов, чат-бот для ресторана, Telegram-бот для заказов еды, AI-ассистент для ресторана, прямые заказы без комиссии агрегаторов, агрегаторы Wolt Glovo Яндекс Еда Choco, интеграция iiko, интеграция r_keeper, Kaspi Pay для ресторана, Webkassa, ресторанный бизнес Казахстан, Алматы, Астана, Шымкент, Караганда',
+  schema: [
+    {
+      '@type': 'SoftwareApplication',
+      name: 'Kafka',
+      applicationCategory: 'BusinessApplication',
+      operatingSystem: 'Web, iOS, Android',
+      inLanguage: ['ru', 'kk', 'en'],
+      description:
+        'Модульная платформа автоматизации ресторанов: своё приложение, сайт и QR-меню, AI-бот для заказов в WhatsApp и Telegram, агрегаторы Wolt, Glovo, Yandex Eats и Choco в одном окне, доставка, CRM, программа лояльности, бэк-офис и обучение персонала. Фиксированная подписка без комиссии с заказа.',
+      featureList: [
+        'Приложение, сайт и QR-меню',
+        'AI-бот для заказов в WhatsApp и Telegram',
+        'Агрегаторы Wolt, Glovo, Yandex Eats, Choco в одном окне',
+        'Онлайн-оплаты и фискализация: TipTopPay, Apple Pay, Google Pay, Webkassa',
+        'Управление доставкой и курьерами',
+        'CRM и аналитика',
+        'Маркетинг и программа лояльности',
+        'Fidele — скидка растёт с каждым визитом',
+        'Бэк-офис, ЭДО и 1С',
+        'Обучение персонала',
+        'AI-ассистент руководителя',
+      ],
+      // Offers with real prices are added to /pricing once the placeholder
+      // prices are confirmed — see docs/GEO-TODO.md («Цены и цифры»).
+    },
+  ],
 };
 
 export const PAGES: PageMeta[] = [
@@ -141,9 +167,13 @@ export function pageSchema(
       '@type': 'Organization',
       '@id': orgId,
       name: SITE.name,
+      alternateName: 'KAFKA.KZ',
       url: abs('/', site),
       logo: abs(SITE.logo, site),
       description: SITE.description,
+      // Disambiguation from Apache Kafka / Franz Kafka: the brand is always
+      // described as the restaurant platform by OSU Technology (docs/GEO-TODO.md).
+      parentOrganization: { '@type': 'Organization', name: 'OSU Technology' },
       areaServed: { '@type': 'Country', name: 'Казахстан' },
       telephone: SITE.phone,
       email: SITE.email,

@@ -1,7 +1,23 @@
 import type { APIRoute } from 'astro';
 
 // Clean-param: Yandex treats URLs that differ only in ad/UTM tags as one page.
-const ROBOTS = (site: URL) => `User-agent: *
+// AI bots are allowed explicitly (GEO): OAI-SearchBot powers ChatGPT search,
+// ChatGPT-User fetches pages on user request, GPTBot crawls for model training.
+// Blocking GPTBot would NOT remove the site from ChatGPT search — it is allowed
+// here deliberately; see docs/GEO-TODO.md.
+const ROBOTS = (site: URL) => `User-agent: OAI-SearchBot
+Allow: /
+Disallow: /404.html
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /404.html
+
+User-agent: GPTBot
+Allow: /
+Disallow: /404.html
+
+User-agent: *
 Allow: /
 Disallow: /404.html
 
