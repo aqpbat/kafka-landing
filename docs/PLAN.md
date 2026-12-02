@@ -38,6 +38,7 @@
 - [x] SEO: title/description/keywords, canonical, Open Graph-картинка, `sitemap.xml`, `robots.txt`, schema.org (Organization, хлебные крошки, FAQ, Service), 404, лендинг `/integrations/rkeeper`.
 - [x] SEO: расширенные keywords и title по семантическому ядру (`docs/SEO.md`), `Clean-param` в robots.txt, 301 с `/index.html`, IndexNow (`npm run indexnow`).
 - [x] GEO: robots.txt с OAI-SearchBot/ChatGPT-User/GPTBot, `public/llms.txt`, Organization (OSU Technology) + SoftwareApplication в schema.org. Ручные работы — `docs/GEO-TODO.md`.
+- [x] Лендинги GEO (черновики, не задеплоено): `/integrations/iiko`, `/integrations/wolt`, `/integrations/glovo`, `/integrations/yandex`, `/qr-menu`, `/whatsapp-ai` — артборды по образцу rkeeper, записи в `PAGES`/`PAGE_LINKS`, ссылки из хаба/футеров/`/products`, `canvas.json`. Ревью и синхронизация в канвас — через пользователя.
 - [ ] SEO после запуска: реальный домен, Google Search Console + Яндекс Вебмастер (коды в `src/lib/seo.ts`), отправить sitemap, Яндекс Бизнес / Google Business Profile, внешние ссылки; лендинги для iiko, 1С, Poster, агрегаторов.
 - [ ] Аналитика.
 - [ ] Доступность и `prefers-reduced-motion`; Lighthouse ≥ 90. Главная сейчас ~480 КБ HTML из-за двух вёрсток — при необходимости оптимизировать.

@@ -100,6 +100,48 @@ export const PAGES: PageMeta[] = [
     breadcrumbs: [home, { name: 'Продукты', path: '/products' }],
   },
   {
+    path: '/qr-menu',
+    file: 'QrMenu',
+    title: 'QR-меню для ресторана — электронное меню с заказом и оплатой — Kafka',
+    description:
+      'Электронное QR-меню для ресторанов и кафе: гость заказывает и платит без официанта и без приложения. Меню и стоп-лист из iiko или r_keeper, оплата онлайн, чеки Webkassa. Запуск от 3 дней.',
+    keywords:
+      'QR-меню, QR-меню для ресторана, QR-меню для кафе, электронное меню, электронное меню для ресторана, меню по QR-коду, заказ по QR-коду, заказ с QR за столом, оплата по QR-коду в ресторане, бесконтактное меню, онлайн-меню для кафе, QR-меню Казахстан, QR-меню Алматы, QR-меню Астана',
+    breadcrumbs: [home, { name: 'Продукты', path: '/products' }, { name: 'QR-меню', path: '/qr-menu' }],
+    faqSchema: true,
+    schema: [
+      {
+        '@type': 'Service',
+        name: 'Электронное QR-меню для ресторанов',
+        serviceType: 'QR-меню с заказом и оплатой за столом',
+        description:
+          'Электронное меню по QR-коду на столе: гость заказывает и оплачивает без официанта и без скачивания приложения. Меню, цены и стоп-лист синхронизируются с iiko или r_keeper, заказ сразу попадает в кассу, оплата через TipTopPay, Apple Pay и Google Pay, чеки через Webkassa.',
+        areaServed: { '@type': 'Country', name: 'Казахстан' },
+      },
+    ],
+  },
+  {
+    path: '/whatsapp-ai',
+    file: 'WhatsappAi',
+    title: 'AI-бот для ресторана в WhatsApp — приём заказов без оператора — Kafka',
+    description:
+      'AI-ассистент для ресторана в WhatsApp и Telegram: отвечает гостям, собирает заказ по меню, выставляет счёт и передаёт оплаченный заказ в кассу. Русский и казахский, без комиссии с заказа.',
+    keywords:
+      'WhatsApp-бот для заказов, WhatsApp-бот для ресторана, чат-бот для ресторана, чат-бот для доставки еды, приём заказов в WhatsApp, WhatsApp Business для ресторана, WhatsApp Business API, Telegram-бот для заказов еды, Telegram-бот для кафе, AI-ассистент для ресторана, ИИ для ресторана, нейросеть для ресторана, автоответчик для заказов, AI-бот Казахстан',
+    breadcrumbs: [home, { name: 'Продукты', path: '/products' }, { name: 'AI-бот в WhatsApp', path: '/whatsapp-ai' }],
+    faqSchema: true,
+    schema: [
+      {
+        '@type': 'Service',
+        name: 'AI-бот для приёма заказов в WhatsApp и Telegram',
+        serviceType: 'AI-ассистент для приёма заказов и оплаты в мессенджерах',
+        description:
+          'Бот отвечает гостям в WhatsApp и Telegram на русском и казахском, собирает заказ по меню из iiko или r_keeper, выставляет счёт и передаёт оплаченный заказ в кассу и на кухню без участия оператора.',
+        areaServed: { '@type': 'Country', name: 'Казахстан' },
+      },
+    ],
+  },
+  {
     path: '/integrations',
     file: 'Integrations',
     title: 'Интеграции Kafka — r_keeper, iiko, 1С, Poster, Wolt, Glovo, Kaspi',
@@ -126,6 +168,90 @@ export const PAGES: PageMeta[] = [
         serviceType: 'Интеграция кассы r_keeper с каналами продаж и агрегаторами',
         description:
           'Подключение кассы r_keeper (R-Keeper) к приложению, сайту, QR-меню, WhatsApp- и Telegram-боту и агрегаторам Wolt, Glovo, Yandex Eats и Choco: заказы автоматически попадают в кассу, меню и стоп-лист синхронизируются.',
+        areaServed: { '@type': 'Country', name: 'Казахстан' },
+      },
+    ],
+  },
+  {
+    path: '/integrations/iiko',
+    file: 'IntegrationIiko',
+    title: 'Интеграция iiko с доставкой и агрегаторами — Kafka',
+    description:
+      'Интеграция iiko с приложением, сайтом, QR-меню, WhatsApp-ботом и агрегаторами Wolt, Glovo, Yandex Eats, Choco. Заказы сразу в кассу, единое меню и стоп-лист. Запуск от 3 дней.',
+    keywords:
+      'интеграция iiko, iiko доставка, iiko агрегаторы, iiko Wolt, iiko Glovo, iiko Яндекс Еда, iiko Yandex Eats, iiko Choco, iiko приложение, iiko сайт, iiko QR-меню, iiko WhatsApp, iiko стоп-лист, iiko Казахстан, iiko Алматы, iiko Астана, айко интеграция, интеграция айко, заказы в iiko автоматически',
+    breadcrumbs: [home, integrations, { name: 'iiko', path: '/integrations/iiko' }],
+    faqSchema: true,
+    schema: [
+      {
+        '@type': 'Service',
+        name: 'Интеграция с iiko',
+        serviceType: 'Интеграция кассы iiko с каналами продаж и агрегаторами',
+        description:
+          'Подключение кассы iiko к приложению, сайту, QR-меню, WhatsApp- и Telegram-боту и агрегаторам Wolt, Glovo, Yandex Eats и Choco: заказы автоматически попадают в кассу, меню и стоп-лист синхронизируются.',
+        areaServed: { '@type': 'Country', name: 'Казахстан' },
+      },
+    ],
+  },
+  {
+    path: '/integrations/wolt',
+    file: 'IntegrationWolt',
+    title: 'Интеграция Wolt с кассой ресторана — iiko, r_keeper — Kafka',
+    description:
+      'Подключение Wolt к iiko, r_keeper, 1С и Poster через Kafka: заказы в одно окно и сразу в кассу, синхронизация меню и стоп-листа. Kafka — без комиссии с заказа. Запуск от 3 дней.',
+    keywords:
+      'интеграция Wolt, подключить ресторан к Wolt, Wolt для ресторанов, Wolt интеграция с кассой, Wolt iiko, Wolt r_keeper, заказы Wolt в кассу, агрегаторы в одном окне, один планшет вместо четырёх, синхронизация меню и стоп-листа, Wolt Казахстан, Wolt Алматы, Wolt Астана',
+    breadcrumbs: [home, integrations, { name: 'Wolt', path: '/integrations/wolt' }],
+    faqSchema: true,
+    schema: [
+      {
+        '@type': 'Service',
+        name: 'Интеграция Wolt с кассой ресторана',
+        serviceType: 'Подключение агрегатора Wolt к POS и каналам продаж',
+        description:
+          'Подключение Wolt к кассам iiko, r_keeper, 1С и Poster через Kafka: заказы из Wolt приходят в одно окно вместе с другими агрегаторами и автоматически попадают в кассу, меню и стоп-лист синхронизируются.',
+        areaServed: { '@type': 'Country', name: 'Казахстан' },
+      },
+    ],
+  },
+  {
+    path: '/integrations/glovo',
+    file: 'IntegrationGlovo',
+    title: 'Интеграция Glovo с iiko и R-Keeper — Kafka',
+    description:
+      'Подключение Glovo к iiko, r_keeper, 1С и Poster через Kafka: заказы в одно окно и сразу в кассу, меню и стоп-лист синхронизируются. Kafka — без комиссии с заказа. Запуск от 3 дней.',
+    keywords:
+      'интеграция Glovo, подключить ресторан к Glovo, Glovo для партнёров, Glovo интеграция с кассой, Glovo iiko, Glovo r_keeper, заказы Glovo в кассу, агрегаторы в одном окне, один планшет вместо четырёх, синхронизация меню и стоп-листа, Glovo Казахстан, Glovo Алматы, Glovo Астана',
+    breadcrumbs: [home, integrations, { name: 'Glovo', path: '/integrations/glovo' }],
+    faqSchema: true,
+    schema: [
+      {
+        '@type': 'Service',
+        name: 'Интеграция Glovo с кассой ресторана',
+        serviceType: 'Подключение агрегатора Glovo к POS и каналам продаж',
+        description:
+          'Подключение Glovo к кассам iiko, r_keeper, 1С и Poster через Kafka: заказы из Glovo приходят в одно окно вместе с другими агрегаторами и автоматически попадают в кассу, меню и стоп-лист синхронизируются.',
+        areaServed: { '@type': 'Country', name: 'Казахстан' },
+      },
+    ],
+  },
+  {
+    path: '/integrations/yandex',
+    file: 'IntegrationYandex',
+    title: 'Интеграция Яндекс Еды с POS-системой ресторана — Kafka',
+    description:
+      'Подключение Яндекс Еды (Yandex Eats) к iiko, r_keeper, 1С и Poster: заказы сразу в кассу, единое меню и стоп-лист, все агрегаторы в одном окне. Запуск от 3 рабочих дней.',
+    keywords:
+      'интеграция Яндекс Еда, интеграция Yandex Eats, подключить ресторан к Яндекс Еде, Яндекс Еда для ресторанов, Яндекс Еда iiko, Яндекс Еда r_keeper, заказы Яндекс Еды в кассу, агрегаторы в одном окне, один планшет вместо четырёх, синхронизация меню и стоп-листа, Яндекс Еда Казахстан, Яндекс Еда Алматы, Яндекс Еда Астана',
+    breadcrumbs: [home, integrations, { name: 'Яндекс Еда', path: '/integrations/yandex' }],
+    faqSchema: true,
+    schema: [
+      {
+        '@type': 'Service',
+        name: 'Интеграция Яндекс Еды с кассой ресторана',
+        serviceType: 'Подключение агрегатора Яндекс Еда (Yandex Eats) к POS и каналам продаж',
+        description:
+          'Подключение Яндекс Еды (Yandex Eats) к кассам iiko, r_keeper, 1С и Poster через Kafka: заказы приходят в одно окно вместе с другими агрегаторами и автоматически попадают в кассу, меню и стоп-лист синхронизируются.',
         areaServed: { '@type': 'Country', name: 'Казахстан' },
       },
     ],

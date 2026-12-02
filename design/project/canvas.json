@@ -79,6 +79,60 @@
       "w": 1440,
       "x": 10870,
       "y": 0
+    },
+    "IntegrationIiko.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Интеграция iiko · Desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 8200
+    },
+    "IntegrationWolt.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Интеграция Wolt · Desktop",
+      "w": 1440,
+      "x": 1520,
+      "y": 8200
+    },
+    "IntegrationGlovo.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Интеграция Glovo · Desktop",
+      "w": 1440,
+      "x": 3040,
+      "y": 8200
+    },
+    "IntegrationYandex.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Интеграция Яндекс Еды · Desktop",
+      "w": 1440,
+      "x": 4560,
+      "y": 8200
+    },
+    "QrMenu.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "QR-меню · Desktop",
+      "w": 1440,
+      "x": 6080,
+      "y": 8200
+    },
+    "WhatsappAi.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "WhatsApp AI · Desktop",
+      "w": 1440,
+      "x": 7600,
+      "y": 8200
     }
   },
   "createdOnFiles": {
@@ -95,8 +149,14 @@
     "Mobile.dc.html",
     "UIKit.dc.html",
     "Products.dc.html",
+    "QrMenu.dc.html",
+    "WhatsappAi.dc.html",
     "Integrations.dc.html",
     "IntegrationRkeeper.dc.html",
+    "IntegrationIiko.dc.html",
+    "IntegrationWolt.dc.html",
+    "IntegrationGlovo.dc.html",
+    "IntegrationYandex.dc.html",
     "Cases.dc.html",
     "Pricing.dc.html",
     "Partners.dc.html"
