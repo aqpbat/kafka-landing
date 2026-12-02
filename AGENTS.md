@@ -54,10 +54,12 @@
 | `Products.dc.html` | Все модули подробно + конструктор набора модулей |
 | `IntegrationRkeeper.dc.html` | SEO-лендинг «Интеграция r_keeper» (`/integrations/rkeeper`): схема работы, возможности, шаги подключения, FAQ на `<details>` (текст ответов всегда в HTML) |
 | `Integrations.dc.html`, `Pricing.dc.html` (тарифы Старт/Рост/Сеть + FAQ), `Partners.dc.html` | Внутренние страницы |
+| `QrMenu`, `WhatsappAi`, `MobileApp`, `Aggregators`, `Delivery`, `Crm`, `Loyalty`, `Fidele`, `BackOffice`, `AiAssistant`, `Training` | SEO-лендинги модулей (`/qr-menu`, `/whatsapp-ai`, `/mobile-app`, `/aggregators`, `/delivery`, `/crm`, `/loyalty`, `/fidele`, `/back-office`, `/ai-assistant`, `/training`) — одинаковая структура: шапка, «Как это работает», возможности, шаги, FAQ на `<details>`, форма демо. Хлебные крошки — через «Продукты» |
+| `IntegrationIiko`, `IntegrationWolt`, `IntegrationGlovo`, `IntegrationYandex` | SEO-лендинги интеграций по образцу r_keeper |
 | `Cases.dc.html` | Кейсы — **временно скрыты**: нет записи в `PAGES`, страница `/cases` не собирается, ссылки на неё, блок «Кейсы» на главной (`Main`, `Mobile`) и «Мини-кейс» в `Products` убраны. Чтобы вернуть — восстановить запись в `seo.ts` и ссылки в навигации |
 | `UIKit.dc.html` | UI-кит: цвета, типографика, логотип, иконки, кнопки — сверяйтесь с ним |
 
-Страницы ссылаются друг на друга по имени файла (`href="Products.dc.html"`). Шапка, меню и блок демо-формы **скопированы** в каждый файл, а не вынесены в компонент — общую правку нужно повторить во всех страницах (и в `Mobile.dc.html`).
+Страницы ссылаются друг на друга по имени файла (`href="Products.dc.html"`). Шапка (вместе с выпадающим меню «Продукты» — `.pmenu`, чистый CSS на hover/focus, 11 модулей), меню и блок демо-формы **скопированы** в каждый файл, а не вынесены в компонент — общую правку нужно повторить во всех страницах (и в `Mobile.dc.html`).
 
 ## Формат `.dc.html` (то, что ломается молча)
 

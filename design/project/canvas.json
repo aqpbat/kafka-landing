@@ -133,6 +133,87 @@
       "w": 1440,
       "x": 7600,
       "y": 8200
+    },
+    "MobileApp.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Мобильное приложение · Desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 16400
+    },
+    "Aggregators.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Агрегаторы · Desktop",
+      "w": 1440,
+      "x": 1520,
+      "y": 16400
+    },
+    "Delivery.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Доставка · Desktop",
+      "w": 1440,
+      "x": 3040,
+      "y": 16400
+    },
+    "Crm.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "CRM · Desktop",
+      "w": 1440,
+      "x": 4560,
+      "y": 16400
+    },
+    "Loyalty.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Лояльность · Desktop",
+      "w": 1440,
+      "x": 6080,
+      "y": 16400
+    },
+    "Fidele.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Fidele · Desktop",
+      "w": 1440,
+      "x": 7600,
+      "y": 16400
+    },
+    "BackOffice.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Бэк-офис · Desktop",
+      "w": 1440,
+      "x": 9120,
+      "y": 16400
+    },
+    "AiAssistant.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "AI-ассистент · Desktop",
+      "w": 1440,
+      "x": 0,
+      "y": 21200
+    },
+    "Training.dc.html": {
+      "expand": "fill",
+      "h": 4600,
+      "is_interactive": true,
+      "title": "Обучение · Desktop",
+      "w": 1440,
+      "x": 1520,
+      "y": 21200
     }
   },
   "createdOnFiles": {
@@ -151,6 +232,15 @@
     "Products.dc.html",
     "QrMenu.dc.html",
     "WhatsappAi.dc.html",
+    "MobileApp.dc.html",
+    "Aggregators.dc.html",
+    "Delivery.dc.html",
+    "Crm.dc.html",
+    "Loyalty.dc.html",
+    "Fidele.dc.html",
+    "BackOffice.dc.html",
+    "AiAssistant.dc.html",
+    "Training.dc.html",
     "Integrations.dc.html",
     "IntegrationRkeeper.dc.html",
     "IntegrationIiko.dc.html",

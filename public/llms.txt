@@ -32,6 +32,19 @@ Kafka — модульная SaaS-платформа для ресторанов
 - [Модули](https://kafka.kz/products): подробное описание каждого модуля и конструктор набора
 - [Интеграции](https://kafka.kz/integrations): поддерживаемые кассы, агрегаторы и оплаты
 - [Интеграция r_keeper](https://kafka.kz/integrations/rkeeper): схема работы, возможности, шаги подключения, FAQ
+- [Интеграция iiko](https://kafka.kz/integrations/iiko): подключение iiko к каналам продаж и агрегаторам
+- [Интеграции Wolt, Glovo, Яндекс Еда](https://kafka.kz/integrations/wolt): заказы агрегаторов в кассу (также /integrations/glovo, /integrations/yandex)
+- [Мобильное приложение](https://kafka.kz/mobile-app): приложение под бренд ресторана, сайт с онлайн-заказом, Telegram Mini App
+- [QR-меню](https://kafka.kz/qr-menu): электронное меню с заказом и оплатой за столом
+- [AI-бот в WhatsApp](https://kafka.kz/whatsapp-ai): приём заказов и оплаты в WhatsApp и Telegram
+- [Агрегаторы в одном окне](https://kafka.kz/aggregators): Wolt, Glovo, Yandex Eats, Choco в одном окне и в кассе
+- [Доставка](https://kafka.kz/delivery): автоматический выбор курьерской службы по цене и времени
+- [CRM](https://kafka.kz/crm): карточка гостя, история заказов, меню-инжиниринг
+- [Программа лояльности](https://kafka.kz/loyalty): бонусы, уровни, промокоды, рассылки, мини-игры
+- [Fidele](https://kafka.kz/fidele): скидка, растущая с каждым визитом подряд
+- [Бэк-офис и 1С](https://kafka.kz/back-office): ЭДО с поставщиками, оприходование в 1С, заказы по остаткам
+- [AI-ассистент руководителя](https://kafka.kz/ai-assistant): ответы по выручке и отменам всех точек в чате
+- [Обучение персонала](https://kafka.kz/training): видеокурсы по iiko, r_keeper и стандартам сервиса
 - [Тарифы](https://kafka.kz/pricing): Старт, Рост, Сеть; подписка без комиссии с заказа; калькулятор модулей
 - [Партнёрам](https://kafka.kz/partners): программа для дилеров r_keeper и iiko, интеграторов и агентств
 
